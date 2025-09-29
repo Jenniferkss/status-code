@@ -1,0 +1,22 @@
+{
+  "name": "status-code",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cls && nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jenniferkss/status-code.git"
+  },
+  "keywords": ["Node","SENAI"],
+  "author": "Jennifer",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Jenniferkss/status-code/issues"
+  },
+  "homepage": "https://github.com/Jenniferkss/status-code#readme",
+  "description": ""
+}
